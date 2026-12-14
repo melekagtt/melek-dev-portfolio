@@ -32,19 +32,20 @@ function Home() {
           <div className="highlight-card">
             <h3>Front-End &amp; WordPress</h3>
             <p>
-              HTML, CSS, JavaScript, React &amp; WordPress site customization
+              HTML, CSS, JavaScript,next js,React &amp; WordPress site customization
             </p>
           </div>
+
           <div className="highlight-card">
             <h3>Databases &amp; IT Support</h3>
             <p>
-              MySQL, SQL Server, Windows OS setup &amp; troubleshooting
+              MySQL,Windows OS setup &amp; troubleshooting
             </p>
           </div>
           <div className="highlight-card">
             <h3>Creative &amp; Visuals</h3>
             <p>
-              Photoshop, Illustrator, InDesign &amp; social media visuals
+              Photoshop, &amp; social media visuals
             </p>
           </div>
         </div>
